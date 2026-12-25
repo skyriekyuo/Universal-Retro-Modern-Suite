@@ -10,3 +10,6 @@ Standardized 19-system Roms/, BIOS/, Saves/, and Wallpapers/ (640x480 + 1920x108
 
 ## Disclaimer
 Contains zero copyrighted ROMs, BIOS files, or commercial game assets.
+
+## Complete Step-by-Step Guide, Cheats & Best-Only Games
+Read **[COMPLETE_MASTER_GUIDE.md](COMPLETE_MASTER_GUIDE.md)** for dummy-proof setup steps, cheat plugins, overclocking tips, and curated best-only game lists.
