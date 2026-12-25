@@ -5,3 +5,4 @@ es, snes, gb, gbc, gba, megadrive):** Super Metroid, Chrono Trigger, Zelda: A Li
 64, saturn, dreamcast, 
 ds, psp):** Castlevania: Symphony of the Night, Final Fantasy VII, Zelda: Ocarina of Time, Super Mario 64, Panzer Dragoon Saga, Marvel vs. Capcom 2.
 - **Modern Tiers (gc, wii, ps2, 3ds):** Metroid Prime, Super Mario Galaxy, Shadow of the Colossus, Persona 4, Zelda: A Link Between Worlds.
+
