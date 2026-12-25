@@ -8,3 +8,4 @@
 - Open **RetroArch > Online Updater > Update Cheats** to download the complete `.cht` database for every retro system (`Quick Menu > Cheats > Load Cheat File`).
 
 
+
