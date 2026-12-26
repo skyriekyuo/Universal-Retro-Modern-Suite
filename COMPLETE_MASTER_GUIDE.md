@@ -6,3 +6,9 @@
 - **Retroid Pocket 4/5 & AYN Odin 2 (Android):** Install **ES-DE** + **RetroArch** + **NetherSX2** (PS2) + **Dolphin** (GC/Wii) + **DuckStation** (PS1) + **PPSSPP** (PSP).
 ## 2. Universal Cheats (`RetroArch` + Standalone Emulators)
 - Open **RetroArch > Online Updater > Update Cheats** to download the complete `.cht` database for every retro system (`Quick Menu > Cheats > Load Cheat File`).
+
+
+
+
+
+
